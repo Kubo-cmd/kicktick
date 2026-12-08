@@ -19,7 +19,7 @@ fi
 
 # Build with v3 arch
 echo "=== Building ==="
-SOL_R4="/Users/test/.local/share/solana/install/releases/stable-6a8c724a9ed8f093127ef6066e0bcfb074193cc3/solana-release"
+SOL_R4="${SOL_R4:-$HOME/.local/share/solana/install/releases/stable-6a8c724a9ed8f093127ef6066e0bcfb074193cc3/solana-release}"
 export PATH="$SOL_R4/bin:$HOME/.cargo/bin:$PATH"
 anchor build --arch v3
 

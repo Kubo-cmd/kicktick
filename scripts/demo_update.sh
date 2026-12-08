@@ -22,7 +22,7 @@
 set -euo pipefail
 
 # --- config ---
-REPO="/Users/test/projects/kicktick"
+REPO="${REPO:-$(cd "$(dirname "$0")/.." && pwd)}"
 SOLANA_RELEASE="$HOME/.local/share/solana/install/releases/stable-6a8c724a9ed8f093127ef6066e0bcfb074193cc3/solana-release/bin"
 export PATH="$SOLANA_RELEASE:$HOME/.cargo/bin:$PATH"
 RPC="http://127.0.0.1:8899"

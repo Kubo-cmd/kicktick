@@ -22,7 +22,7 @@ import WebSocket from "ws";
 
 const RPC = "http://127.0.0.1:8899";
 const PROGRAM_ID = "CYsfi63w4ZDAvRhToQzo6syGyZYEtDUafmuyRTVnysHP";
-const IDL_PATH = "/Users/test/projects/kicktick/target/idl/kicktick.json";
+const IDL_PATH = process.env.KICKTICK_IDL_PATH || process.cwd() + "/target/idl/kicktick.json";
 const WS_PORT = 8080;
 const FIXTURE = 12345;
 
